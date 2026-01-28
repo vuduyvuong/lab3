@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Danh sách sinh viên</title>
+    <style>
+        table, th, td {
+            border: 1px solid black;
+            border-collapse: collapse;
+            padding: 6px;
+        }
+    </style>
+</head>
+<body>
+
+<h2>DANH SÁCH SINH VIÊN</h2>
+
+<h3>Thêm / Cập nhật sinh viên</h3>
+<input type="text" id="name" placeholder="Tên">
+<input type="number" id="age" placeholder="Tuổi">
+<input type="email" id="email" placeholder="Email">
+<button onclick="addStudent()">Add / Update</button>
+
+
+<hr>
+
+<h3>Tìm kiếm</h3>
+<input type="text" id="searchName" placeholder="Nhập tên">
+<button onclick="searchStudent()">Search</button>
+
+<hr>
+
+<table>
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Tên</th>
+            <th>Tuổi</th>
+            <th>Email</th>
+            <th>Hành động</th>
+        </tr>
+    </thead>
+    <tbody id="studentTable"></tbody>
+</table>
+
+<script src="script.js"></script>
+</body>
+</html>
